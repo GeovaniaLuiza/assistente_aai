@@ -1,18 +1,14 @@
 Como Executar o Projeto:
 
-🚀 Como Executar o Projeto
 1. Clonar o repositório
 git clone https://github.com/GeovaniaLuiza/assistente_aai.git
 2. Acessar a pasta
 cd projeto-assistente-virtual
 3. Instalar bibliotecas manualmente
-
-Exemplo:
-
-pip install speechrecognition
-pip install pyttsx3
-pip install pytesseract
-pip install pdfplumber
+    pip install speechrecognition
+    pip install pyttsx3
+    pip install pytesseract
+    pip install pdfplumber
 4. Executar o sistema
 python main.py
 
